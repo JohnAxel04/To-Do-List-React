@@ -69,4 +69,111 @@
 #navSection{
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    height: 10%;
+    background-color: grey;   
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    padding: 0 20px;
+}
+
+#logo{
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: rgb(19, 46, 48);
+    text-decoration: none;
+}
+#navItem a{
+    text-decoration: none;
+    color: rgb(19, 46, 48);
+}
+#navItem a:last-child{
+    color: rgb(255, 255, 255);
+}
+#navItem{
+    display: flex;
+    
+    gap: 7px;
+    font-size: 1.15rem;
+}
+#todoContainer{
+    margin-top: 10px;
+    width: 100%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 10px;
+    color: rgb(19, 46, 48);
+}
+#todoContainer h2{
+    font-size: 2rem;
+    font-family:"Poppins";
+}
+table{
+    width: 90%;
+    border-collapse: collapse;
+    
+}
+th{
+    border:1px solid;
+    padding: 5px 0;
+}
+tbody tr td{
+    border: solid 1px;
+    text-align: center;
+    padding: 5px 0;
+} 
+#dashBoardContainer{
+    top: 8%;
+    width: 75%;
+    height: 80vh;
+    transform: translateX(-50%);
+    position: absolute;
+    z-index: 999;
+    left: 50%;
+    background-color: white;
+}
+#dashboardNav{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 11%;
+    border-bottom: 1px solid;
+}
+#dashboardItem{
+    display: grid;
+    width: 100%;
+    height: 89%;
+    grid-template-areas: 
+    "clock weather calc"
+    "todo weather quote"
+    "todo note quote";
+    padding: 15px;
+    gap: 10px;
+}
+.dashboardItems{
+    border: 1px solid;
+    width: 100%;
+    height: 100%;
+    border-radius: 2.5px;
+}
+#dashboardItem1{
+    grid-area: clock;
+}
+#dashboardItem2{
+    grid-area: weather;
+}
+#dashboardItem3{
+    grid-area: calc;
+}
+#dashboardItem4{
+    grid-area: todo;
+}
+#dashboardItem5{
+    grid-area: note;
+}
+#dashboardItem6{
+    grid-area: quote;
 }
