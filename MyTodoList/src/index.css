@@ -58,14 +58,17 @@
     position: absolute;
     top: 8%;
     left: 50%;
-    z-index: 999;
-    background-color: #cacacc;
-    width: 75%;
+    z-index: 8;
+    width: auto;
+    height: 100%;
     height: 80vh;
     transform: translateX(-50%);
     border-radius: 18px;
+    background-color: #aaa;
 }
-
+/* form{
+    display: flex;
+} */
 #navSection{
     display: flex;
     justify-content: space-between;
@@ -146,6 +149,9 @@ tbody tr td{
     display: grid;
     width: 100%;
     height: 89%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+
     grid-template-areas: 
     "clock weather calc"
     "todo weather quote"
@@ -154,10 +160,12 @@ tbody tr td{
     gap: 10px;
 }
 .dashboardItems{
-    border: 1px solid;
-    width: 100%;
-    height: 100%;
+    min-width: 0;
+    min-height: 0;
     border-radius: 2.5px;
+    position: relative;
+    z-index: 999;
+    overflow: hidden;
 }
 #dashboardItem1{
     grid-area: clock;
@@ -167,13 +175,37 @@ tbody tr td{
 }
 #dashboardItem3{
     grid-area: calc;
+    border: 1px solid;
 }
 #dashboardItem4{
     grid-area: todo;
+    border: 1px solid;
 }
 #dashboardItem5{
     grid-area: note;
+    border: 1px solid;
 }
 #dashboardItem6{
     grid-area: quote;
+    border: 1px solid;
+}
+#miniTodoContainer{
+    width: 100%;
+    height: 100%;
+    border: solid red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    font-family: "Poppins";
+    cursor: pointer;
+}
+.miniTasks{
+    display: flex;
+    gap: 5px;
+    justify-content: space-around;
+    width: 100%;
+    border-bottom: 1px solid;
+    padding: 7px;
 }
