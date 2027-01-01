@@ -1,6 +1,7 @@
 import { useState } from "react";
 import MainSection from "./hero";
 import MiniTodo from "./miniTodo";
+import MyFirst3D from "./mycharacter";
 
 function MainDashboard({tasks, setTasks}){
     const [expanded, setExpand] = useState(false);
@@ -20,12 +21,14 @@ function MainDashboard({tasks, setTasks}){
                     <MiniTodo tasks={tasks}/>
                 </div>
                 <div id="dashboardItem5" className="dashboardItems">5</div>
-                <div id="dashboardItem6" className="dashboardItems">6</div>
+                <div id="dashboardItem6" className="dashboardItems">
+                    <MyFirst3D />
+                </div>
             </div>
             
             {expanded &&(
                 <div id="expandedTodo">
-                    <button onClick={() => setExpand(false)}>Close</button>
+                    <button id="cancel" onClick={() => setExpand(false)}>Close</button>
                     <MainSection tasks={tasks} setTasks={setTasks}/>
                 </div>
             )}

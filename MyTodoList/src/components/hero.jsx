@@ -8,9 +8,7 @@ function MainSection({tasks,setTasks}){
     const [editIndex, setEditIndex] = useState(null);
     const [taskInput, setTaskInput] = useState("");
 
-    useEffect(() => {
-        localStorage.setItem("myTasks", JSON.stringify(tasks));
-    }, [tasks]);
+    
 
     function addTask(){
         if(title.trim() === "" || taskInput.trim() === "" || deadline.trim() === ""){

@@ -7,12 +7,12 @@ function MiniTodo({ tasks }){
             <section id="miniTodoContainer">
                 <h3>My Task</h3>
                 {tasks.map((task,index) => (
-                    <div className="miniTasks">
-                        <h4 key={index}>{task.title}</h4>
-                        <p key={index}>
+                    <div className="miniTasks" key={index}>
+                        <h4 >{task.title}</h4>
+                        <p >
                             {task.task}
                         </p>
-                        <span key={index}>{task.deadline}</span>
+                        <span >{task.deadline}</span>
                     </div>
                     
                 ))}

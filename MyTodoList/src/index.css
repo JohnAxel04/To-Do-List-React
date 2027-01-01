@@ -56,10 +56,10 @@
 
 #mainSection{
     position: absolute;
-    top: 8%;
+    /* top: 8%; */
     left: 50%;
-    z-index: 8;
-    width: auto;
+    z-index: 99;
+    width: 100%;
     height: 100%;
     height: 80vh;
     transform: translateX(-50%);
@@ -188,11 +188,12 @@ tbody tr td{
 #dashboardItem6{
     grid-area: quote;
     border: 1px solid;
+    background: radial-gradient(grey,rgb(80, 79, 79),rgb(39, 39, 39),black);
+    border-radius: 15px;
 }
 #miniTodoContainer{
     width: 100%;
     height: 100%;
-    border: solid red;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -201,11 +202,45 @@ tbody tr td{
     font-family: "Poppins";
     cursor: pointer;
 }
-.miniTasks{
+.miniTasks {
     display: flex;
-    gap: 5px;
-    justify-content: space-around;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
     width: 100%;
+    min-width: 0;
     border-bottom: 1px solid;
-    padding: 7px;
+}
+
+.miniTasks h4 {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.miniTasks p {
+    flex: 2;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.miniTasks span {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+#expandedTodo{
+    position: fixed;
+    z-index: 999;
+    top: -22px;
+    width: 100%;
+    height: 100%;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: left; */
+    
+}
+#cancel{
+    position: relative;
+    left: 96%;
 }
