@@ -1,0 +1,266 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.spotlightContainer {
+    min-height: 100vh;
+    width: 100%;
+    background: #101018;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    z-index: 1;
+}
+
+.spotlight {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+
+    background: radial-gradient(
+        circle,
+        rgba(80, 100, 255, 0.25) 0%,
+        rgba(80, 100, 255, 0.12) 35%,
+        transparent 70%
+    );
+
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.spotlightContainer h1,
+.spotlightContainer p {
+    position: relative;
+    z-index: 1;
+}
+
+.spotlightContainer h1 {
+    font-size: 3rem;
+}
+
+.spotlightContainer p {
+    margin-top: 15px;
+    color: #aaa;
+}
+
+#mainSection{
+    position: absolute;
+    /* top: 8%; */
+    left: 50%;
+    z-index: 99;
+    width: 100%;
+    height: 100%;
+    height: 80vh;
+    transform: translateX(-50%);
+    border-radius: 18px;
+    background-color: #aaa;
+}
+/* form{
+    display: flex;
+} */
+#navSection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10%;
+    background-color: grey;   
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    padding: 0 20px;
+}
+
+#logo{
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: rgb(19, 46, 48);
+    text-decoration: none;
+}
+#navItem a{
+    text-decoration: none;
+    color: rgb(19, 46, 48);
+}
+#navItem a:last-child{
+    color: rgb(255, 255, 255);
+}
+#navItem{
+    display: flex;
+    
+    gap: 7px;
+    font-size: 1.15rem;
+}
+#todoContainer{
+    margin-top: 10px;
+    width: 100%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 10px;
+    color: rgb(19, 46, 48);
+}
+#todoContainer h2{
+    font-size: 2rem;
+    font-family:"Poppins";
+}
+table{
+    width: 90%;
+    border-collapse: collapse;
+    
+}
+th{
+    border:1px solid;
+    padding: 5px 0;
+}
+tbody tr td{
+    border: solid 1px;
+    text-align: center;
+    padding: 5px 0;
+} 
+#dashBoardContainer{
+    top: 8%;
+    width: 75%;
+    height: 80vh;
+    transform: translateX(-50%);
+    position: absolute;
+    z-index: 999;
+    left: 50%;
+    background-color: white;
+}
+#dashboardNav{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 11%;
+    border-bottom: 1px solid;
+}
+#dashboardItem{
+    display: grid;
+    width: 100%;
+    height: 89%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+
+    grid-template-areas: 
+    "clock weather calc"
+    "todo weather quote"
+    "todo note quote";
+    padding: 15px;
+    gap: 10px;
+}
+.dashboardItems{
+    min-width: 0;
+    min-height: 0;
+    border-radius: 2.5px;
+    position: relative;
+    z-index: 999;
+    overflow: hidden;
+}
+#dashboardItem1{
+    grid-area: clock;
+}
+#dashboardItem2{
+    grid-area: weather;
+}
+#dashboardItem3{
+    grid-area: calc;
+    border: 1px solid;
+}
+#dashboardItem4{
+    grid-area: todo;
+    border: 1px solid;
+}
+#dashboardItem5{
+    grid-area: note;
+    border: 1px solid;
+}
+#dashboardItem6{
+    grid-area: quote;
+    border: 1px solid;
+    background: radial-gradient(grey,rgb(80, 79, 79),rgb(39, 39, 39),black);
+    border-radius: 15px;
+}
+#miniTodoContainer{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    font-family: "Poppins";
+    cursor: pointer;
+}
+.miniTasks {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    border-bottom: 1px solid;
+}
+
+.miniTasks h4 {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.miniTasks p {
+    flex: 2;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.miniTasks span {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+#expandedTodo{
+    position: fixed;
+    z-index: 999;
+    top: -22px;
+    width: 100%;
+    height: 100%;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: left; */
+    
+}
+#cancel{
+    position: relative;
+    left: 96%;
+}
+
+#myCube{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+#myCube canvas{
+    height: 80%;
+}
+#myCube h2{
+    height: 20%;
+    align-self: center;
+    font-size: 1rem;
+    color: rgb(141, 134, 134);
+    text-align: center;
+}
+#speakBtn{
+    position: absolute;
+    display: none;
+}
